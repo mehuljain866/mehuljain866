@@ -24,6 +24,8 @@ Hey, I'm **Mehul Jain**, a student developer and maker based in India. I build p
 - **IIT Kharagpur:** 5th Place out of 5,000 participants
 - **IIT Guwahati:** 1st Place
 - **Evotech:** 1st Prize, Open Category / Open Challenge
+- **AquaWave**
+- **USS AI Hackathon:** Finalist
 
 ### Tools & interests
 
