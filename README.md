@@ -22,10 +22,10 @@ Hey, I'm **Mehul Jain**, a student developer and maker based in India. I build p
 ### Recognition
 
 - **IIT Kharagpur:** 5th Place out of 5,000 participants
-- **IIT Guwahati:** 1st Place
+- **IIT Guwahati:** 1st Place, SCIENTIFIQUE: Model Presentation
 - **Evotech:** 1st Prize, Open Category / Open Challenge
-- **AquaWave**
-- **USS AI Hackathon:** Finalist
+- **AquaWave:** Outstanding Product Award, ₹21,500 seed grant through La Fondation Dassault Systèmes and Atal Innovation Mission, NITI Aayog
+- **USAII Global AI Hackathon 2026:** Finalist (High School Level), for Viveka
 
 ### Tools & interests
 
